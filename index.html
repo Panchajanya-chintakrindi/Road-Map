@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Project Portal | Professional Services</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Project<span>Flow</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Settings</a></li>
+        </ul>
+        <button id="logoutBtn">Log Out</button>
+    </nav>
+
+    <main class="container">
+        <header class="project-header">
+            <h1>Active Client Project</h1>
+            <p>Task Level: <strong>High Priority (Hard)</strong></p>
+        </header>
+
+        <section class="grid">
+            <div class="card">
+                <h3>Project Overview</h3>
+                <p>Full-stack development for secure client data management. Integration of front-end UI with encrypted back-end protocols.</p>
+                <div class="status-badge">In Progress</div>
+            </div>
+
+            <div class="card">
+                <h3>Data Security</h3>
+                <p>Status: <span id="securityStatus">Monitoring</span></p>
+                <button class="action-btn" onclick="toggleSecurity()">Run Security Audit</button>
+            </div>
+
+            <div class="card">
+                <h3>Development Resources</h3>
+                <ul>
+                    <li><a href="https://roadmap.sh/full-stack" target="_blank">Full-Stack Roadmap</a></li>
+                    <li>Google Meet Documentation</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="code-terminal">
+            <header>Console Log</header>
+            <div id="logContent">System initialized. Waiting for input...</div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
